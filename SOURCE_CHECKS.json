@@ -1,0 +1,37 @@
+{
+  "python_files_parsed": 18,
+  "configs_checked": 3,
+  "gpu_commands_checked": 3,
+  "real_examples_checked": 2,
+  "errors": [],
+  "passed": true,
+  "project_modules_imported": false,
+  "model_execution": false,
+  "gpu_execution": false,
+  "javascript_syntax": "passed; Node --check",
+  "viewer_browser_checked": true,
+  "viewer_checks": {
+    "real_sample_selections": 2,
+    "input_dimensions": [
+      [
+        224,
+        224
+      ],
+      [
+        224,
+        224
+      ]
+    ],
+    "model_boxes_absent": true,
+    "model_counts_absent": true,
+    "confidence_slider_checked": true,
+    "reset_checked": true,
+    "script_errors": [],
+    "file_upload_checked": false,
+    "json_ingestion_checked": false,
+    "comparison_download_checked": false
+  },
+  "training_executed": false,
+  "inference_executed": false,
+  "runtime_checks_executed": false
+}

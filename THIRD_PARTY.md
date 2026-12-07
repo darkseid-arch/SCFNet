@@ -1,0 +1,7 @@
+# Third-party software and image rights
+
+PyTorch, torchvision, NumPy, Pillow and tifffile are dependencies under their own licenses. ResNet50 and stock NMS are called through torchvision. No third-party detector source, pretrained checkpoint, compiled CUDA extension, source PDF, original training dataset archive, user credential or local runtime is bundled.
+
+The accompanying article is Wang, Xu, Guo, Zhang and Wang (2022), *SCFNet: Semantic Condition Constraint Guided Feature Aware Network for Aircraft Detection in SAR Images*, IEEE TGRS 60, 5239420, [DOI 10.1109/TGRS.2022.3224599](https://doi.org/10.1109/TGRS.2022.3224599). The supplied PDF carries an IEEE copyright notice rather than a Creative Commons license. The two extracted Figure 10(c,d) image examples remain separately attributed publication material; they are not relicensed under the code's MIT license. The notice states personal use is permitted and republication/redistribution requires IEEE permission. No permission grant is asserted by this source package. Original satellite/dataset terms remain separate. [Image source record](assets/real_imagery/README.md).
+
+API references: [ResNet50](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html), [NMS](https://docs.pytorch.org/vision/stable/generated/torchvision.ops.nms.html), [PyTorch version pairs](https://docs.pytorch.org/get-started/previous-versions/).

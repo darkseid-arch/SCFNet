@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this implementation."
+type: software
+title: "SCFNet paper companion implementation"
+version: 0.1.0
+authors:
+  - name: "darkseid-arch"
+preferred-citation:
+  type: article
+  title: "SCFNet: Semantic Condition Constraint Guided Feature Aware Network for Aircraft Detection in SAR Images"
+  authors:
+    - family-names: Wang
+      given-names: Zhen
+    - family-names: Xu
+      given-names: Nan
+    - family-names: Guo
+      given-names: Jianxin
+    - family-names: Zhang
+      given-names: Chuanlei
+    - family-names: Wang
+      given-names: Buhong
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  volume: 60
+  year: 2022
+  doi: "10.1109/TGRS.2022.3224599"

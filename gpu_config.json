@@ -1,0 +1,96 @@
+{
+  "model": {
+    "num_classes": 7,
+    "backbone": "resnet50",
+    "feature_dim": 128,
+    "gcat_dim": 2048,
+    "token_grid": 16,
+    "attention_heads": 4,
+    "anchor_sizes": [
+      12.0,
+      24.0,
+      48.0,
+      96.0
+    ],
+    "anchor_ratios": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "freeze_bn": true,
+    "imagenet_normalize": true,
+    "use_lga": true,
+    "use_msf": true,
+    "use_ffp": true,
+    "use_gcat": true
+  },
+  "data": {
+    "num_classes": 7,
+    "class_names": [
+      "A220",
+      "A330",
+      "A320/321",
+      "Boeing737-800",
+      "Boeing787",
+      "ARJ216",
+      "other"
+    ],
+    "train": "data/fg_sad/train.json",
+    "val": "data/fg_sad/val.json",
+    "test": "data/fg_sad/test.json",
+    "image_scale": 255.0,
+    "channels": [
+      0,
+      1,
+      2
+    ],
+    "crop_size": 512,
+    "scale_range": [
+      0.8,
+      1.2
+    ],
+    "rotate90": true,
+    "crops_per_image": 1
+  },
+  "training": {
+    "output": "artifacts/gpu",
+    "pretrained": null,
+    "epochs": 150,
+    "batch_size": 2,
+    "workers": 0,
+    "lr": 0.001,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "lr_step": 50,
+    "lr_gamma": 0.1,
+    "seed": 42,
+    "precision": "fp32",
+    "positive_iou": 0.5,
+    "negative_iou": 0.4,
+    "focal_gamma": 2.0,
+    "focal_epsilon": 1e-06,
+    "loss_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "use_scc": true,
+    "max_scc_steps": 2,
+    "scc_score": 0.5,
+    "scc_nms": 0.5,
+    "scc_position_tolerance": 0.1,
+    "scc_match_iou": 0.3,
+    "clip_grad": 1.0
+  },
+  "validation": {
+    "size": 512,
+    "overlap": 128,
+    "mode": "tile",
+    "score_threshold": 0.001,
+    "confidence": 0.5,
+    "nms_iou": 0.5,
+    "max_detections": 1000,
+    "pre_nms_topk": 3000
+  }
+}

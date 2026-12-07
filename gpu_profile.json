@@ -1,0 +1,32 @@
+{
+  "repository": "SCFNet",
+  "default_device": "cuda:0",
+  "precision_default": "fp32",
+  "batch": 2,
+  "size": 512,
+  "status": "Static preparation only; no local model or GPU execution.",
+  "commands": {
+    "train": [
+      "run.py",
+      "train",
+      "--config",
+      "{root}/gpu_config.json"
+    ],
+    "validate": [
+      "run.py",
+      "evaluate",
+      "--size",
+      "512",
+      "--overlap",
+      "128"
+    ],
+    "predict": [
+      "run.py",
+      "predict",
+      "--size",
+      "512",
+      "--overlap",
+      "128"
+    ]
+  }
+}
